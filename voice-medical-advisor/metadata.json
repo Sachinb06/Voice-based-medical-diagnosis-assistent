@@ -1,0 +1,8 @@
+{
+  "name": "Voice Medical Advisor",
+  "description": "A voice-only medical advisor assistant in Tamil, featuring a centered interactive microphone, medical-themed animations, and AI-powered health advice.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
